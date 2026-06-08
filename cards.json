@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Glumanda 168/165",
+    "search_query": "Glumanda 168/165 -japanisch -japanese -englisch -english -französisch -french -italienisch -italian -koreanisch -korean -spanisch -spanish -chinesisch -chinese",
+    "max_price": 85.0,
+    "exclude_keywords": [
+      "japanisch", "japanese", "japan", "| jp |", "| jp",
+      "englisch", "english", "| en |", "| eng |",
+      "französisch", "french", "| fr |",
+      "italienisch", "italian", "| it |",
+      "koreanisch", "korean", "| kr |",
+      "spanisch", "spanish", "| es |",
+      "chinesisch", "chinese",
+      "portugiesisch", "portuguese"
+    ]
+  }
+]
